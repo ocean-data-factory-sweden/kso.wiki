@@ -1,5 +1,3 @@
-# References for future development 
-
 ### Segmentation
 [DeepReefMap](https://josauder.github.io/deepreefmap/): Scalable Semantic 3D Mapping of Coral Reefs with Deep Learning
 
